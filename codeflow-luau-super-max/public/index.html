@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeFlow Luau Super-Max</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow-cyan"></div>
+  <div class="bg-glow bg-glow-purple"></div>
+
+  <div class="app">
+    <aside class="sidebar glass">
+      <div class="brand">
+        <div class="brand-icon">⚡</div>
+        <div>
+          <h1>CodeFlow Luau</h1>
+          <p>Super-Max Edition</p>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h2>القدرات</h2>
+        <ul>
+          <li>سكربتات Luau احترافية</li>
+          <li>شرح خطوة بخطوة بالعربية</li>
+          <li>تحديد مكان السكربت في Explorer</li>
+          <li>تحسين الأداء و FPS</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h2>أمثلة سريعة</h2>
+        <div class="quick-prompts">
+          <button type="button" class="quick-btn" data-prompt="أنشئ نظام DataStore لحفظ العملات والمستوى مع شرح مكان كل سكربت">💾 DataStore للعملات</button>
+          <button type="button" class="quick-btn" data-prompt="أنشئ نظام إقصاء (تمت التصفية) مع RemoteEvents وشرح التركيب الكامل">🎯 نظام تمت التصفية</button>
+          <button type="button" class="quick-btn" data-prompt="أنشئ نظام Teleport بين خرائط Roblox مع TeleportService">🌀 نظام Teleport</button>
+        </div>
+      </div>
+
+      <button type="button" id="clearChatBtn" class="clear-btn">🗑️ محادثة جديدة</button>
+    </aside>
+
+    <main class="chat-main glass">
+      <header class="chat-header">
+        <div>
+          <h2>محادثة الذكاء الاصطناعي</h2>
+          <p>اكتب طلبك بالعربية — احصل على سكربت Luau جاهز للنسخ</p>
+        </div>
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Gemini متصل
+        </div>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">🤖</div>
+          <div class="bubble">
+            <p>مرحباً بك في <strong>CodeFlow Luau Super-Max</strong> — أقوى مساعد Roblox Luau بالعربية.</p>
+            <p>صف الميكانيك أو السكربت الذي تريده، وسأشرح لك خطوة بخطوة أين تضعه في Roblox Studio Explorer مع كود محسّن وجاهز للنسخ.</p>
+          </div>
+        </article>
+      </section>
+
+      <form id="chatForm" class="chat-input-area">
+        <textarea
+          id="messageInput"
+          rows="2"
+          placeholder="مثال: أنشئ نظام جمع عملات مع DataStore وشرح مكان كل سكربت..."
+          autocomplete="off"
+          required
+        ></textarea>
+        <button type="submit" id="sendBtn" aria-label="إرسال">
+          <span>إرسال</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="currentColor"/>
+          </svg>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
